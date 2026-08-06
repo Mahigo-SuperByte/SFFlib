@@ -24,7 +24,15 @@ const cardSchema = new mongoose.Schema({
     defense: Number,
     balance: Number,
     passing: Number,
-    strength: Number
+    strength: Number,
+    tactics: Number,
+    passing: Number,
+    vision: Number,
+    dribbling: Number,
+    speed: Number,
+    agility: Number,
+    attack: Number,
+    flair: Number
   }
 });
 
