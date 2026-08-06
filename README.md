@@ -1,2 +1,3 @@
-# ShezanLukoAPI
-a API that Fetches Animal Football Cards from Cereal Box Like Choko Crunch and Corn Flakes
+# libSFF
+An API that Fetches Animal Football Cards from cereal boxes like Choko Crunch and Corn Flakes
+SFFlib stands for  Shezan Football Fever Library, or LoSFF6 stands for Library of Shezan Football Fever 2026
