@@ -19,7 +19,7 @@ const cardSchema = new mongoose.Schema({
   position: String,
   style: String,
   ability: String,
-  stats: {
+  player_stats: {
     control: Number,
     defense: Number,
     balance: Number,
